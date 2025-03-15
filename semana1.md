@@ -1,5 +1,4 @@
-# Semana 1:
-## Información del equipo
+# Información del equipo
  
 <div align="center" style="background-color: rgba(255, 255, 255, 0.05); padding: 20px; border-radius: 10px; margin: 20px 0; box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);">
     <img src="https://imgur.com/I4KotLC.jpg" alt="Aves de Hermes Logo" width="200"/>
@@ -9,7 +8,7 @@
     </h2>
 </div>
  
-### Integrantes del Equipo
+## Integrantes del Equipo
 
 <div align="center">
 <table>
@@ -40,7 +39,7 @@
 </table>
 </div>
 
-### Reglas de funcionamiento
+## Reglas de funcionamiento
 1. Reuniones semanales obligatorias los sábados a las 8:00 PM vía Discord para revisar avances y planear actividades.
 2. Toda comunicación oficial del equipo se realizará a través de los canales de Discord y el grupo de WhatsApp.
 3. Notificar con mínimo 2 horas de anterioridad si no se puede asistir a una reunión programada.
@@ -50,9 +49,9 @@
 7. En caso de ser necesario, se convocara una reunion extraoridinaria con los miembros disponibles convocados a traves de los canales oficiales.
 8. Si se acumulan 5 fallas sin avisar a las reuniones obligatorias o se incumple con 3 entregas programadas sin justificación, sera expulsado del equipo, sin derecho a apelar.
 
-### Estándares de Documentación y Código
+## Estándares de Documentación y Código
 
-#### Principios Generales
+### Principios Generales
 - Se seguirán los principios SOLID en todo el desarrollo
     - Single Responsibility Principle
     - Open/Closed Principle
@@ -65,14 +64,14 @@
 - Cada clase será definida en su propio archivo
 - Se mantendrá una estructura de directorios clara y organizada
 
-#### Nomenclatura
+### Nomenclatura
 - Todo el código (variables, clases, métodos, etc.) debe estar en inglés
 - La documentación debe estar en inglés
 - Usar camelCase para variables y métodos
 - Usar PascalCase para clases
 - Usar SNAKE_CASE para constantes
 
-#### Documentación de Código
+### Documentación de Código
 Cada archivo debe incluir:
 ```java
 /**
@@ -95,7 +94,7 @@ Cada método debe especificar:
 - Excepciones que puede lanzar
 - Ejemplos de uso (si son complejos)
 
-#### Control de Versiones
+### Control de Versiones
 - Commits deben seguir el formato: `tipo(alcance): descripción`
 - Tipos de commits:
     - `feat`: Nuevas características o funcionalidades
@@ -107,7 +106,7 @@ Cada método debe especificar:
     - `chore`: Tareas de mantenimiento, actualizaciones de dependencias
 - Mensajes en español y descriptivos
 
-### Líder del equipo
+## Líder del equipo
 <div align="center" style="background-color: rgba(139, 0, 0, 0.05); padding: 15px; border-radius: 8px; margin: 15px 0;">
     <h4 style="margin: 0; color: #8B0000; font-family: 'Arial', sans-serif;">
         Juan Carlos Quintero Rubiano
@@ -117,4 +116,4 @@ Cada método debe especificar:
     </p>
 </div>
 
-## [Documentación UML](./Documentacion-UML)
+# [Documentación UML](./Documentacion-UML)
