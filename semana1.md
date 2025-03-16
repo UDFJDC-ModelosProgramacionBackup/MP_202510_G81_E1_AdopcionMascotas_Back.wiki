@@ -39,6 +39,16 @@
 </table>
 </div>
 
+## Líder del equipo
+<div align="center" style="background-color: rgba(139, 0, 0, 0.05); padding: 15px; border-radius: 8px; margin: 15px 0;">
+    <h4 style="margin: 0; color: #8B0000; font-family: 'Arial', sans-serif;">
+        Juan Carlos Quintero Rubiano
+    </h4>
+    <p style="margin: 5px 0 0 0; font-size: 0.9em; color: #666;">
+        <i>Team Leader</i>
+    </p>
+</div>
+
 ## Reglas de funcionamiento
 1. Reuniones semanales obligatorias los sábados a las 8:00 PM vía Discord para revisar avances y planear actividades.
 2. Toda comunicación oficial del equipo se realizará a través de los canales de Discord y el grupo de WhatsApp.
@@ -105,15 +115,5 @@ Cada método debe especificar:
     - `test`: Añadir o modificar pruebas
     - `chore`: Tareas de mantenimiento, actualizaciones de dependencias
 - Mensajes en español y descriptivos
-
-## Líder del equipo
-<div align="center" style="background-color: rgba(139, 0, 0, 0.05); padding: 15px; border-radius: 8px; margin: 15px 0;">
-    <h4 style="margin: 0; color: #8B0000; font-family: 'Arial', sans-serif;">
-        Juan Carlos Quintero Rubiano
-    </h4>
-    <p style="margin: 5px 0 0 0; font-size: 0.9em; color: #666;">
-        <i>Team Leader</i>
-    </p>
-</div>
 
 # [Documentación UML](./Documentacion-UML)
