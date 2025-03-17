@@ -256,9 +256,16 @@ Este modelo permite un seguimiento integral de las operaciones del refugio, la a
 # Preguntas al Cliente
 
 - ¿Cuál es la estética general deseada para la aplicación (colores, estilo, experiencia de usuario)?
+- R./ Deben seguir lineamientos generales como las heurísticas de Nielsen, los patrones de diseño de interfaz de usuario (UI-Patterns), las leyes de experiencia de usuario, junto con aspectos relacionados con accesibilidad e internacionalización.
 - ¿Existen funcionalidades adicionales no descritas en el diagrama ni en el glosario que deberían incluirse?
+- R./ Sí.
 - ¿Qué especies de mascotas planea albergar el refugio?
+- R./ Debería estar abierto a cualquier tipo de mascota.
 - ¿Cuál es el volumen de usuarios esperados (tanto adoptantes como personal del refugio)?
+- R./ Se esperan datos masivos, por ejemplo, un millón de usuarios, 500.000 mascotas, varias transacciones por segundo. 
 - ¿Se requiere integración con plataformas de redes sociales para promocionar adopciones?
+- R./ Sí, incluso con otras APIs (e.g., geolocalización, pasarlas de pago, modelos de IA).
 - ¿Existen requisitos específicos para reportes y análisis de datos de operaciones del refugio?
+- R./ Es decisión de diseño del equipo.
 - ¿Hay preferencias sobre el sistema de notificaciones (email, SMS, notificaciones push)?
+- R./ El diseño debería permitir la abstracción de cualquier sistema de notificaciones. 
