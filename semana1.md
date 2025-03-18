@@ -1,6 +1,5 @@
 # Información del equipo
 
-## [Diagramas individuales](DiagramasIndividuales) 
 <div align="center">
     <img src="https://imgur.com/I4KotLC.jpg" alt="Aves de Hermes Logo" width="200"/>
     <h2>
