@@ -6,7 +6,7 @@ En esta sección, presentamos una comparación detallada entre el diseño UML or
 
 ### Estructura Original
 
-![Diagrama UML Original](https://imgur.com/JLowmNX.jpg)
+![Diagrama UML Original](https://imgur.com/x58baWe.jpg)
 
 El diseño original presentaba las siguientes características:
 
@@ -17,7 +17,7 @@ El diseño original presentaba las siguientes características:
 
 ### Estructura Refactorizada
 
-![Diagrama UML con Strategy Pattern](https://imgur.com/zsAXHYC.jpg)
+![Diagrama UML con Strategy Pattern](https://imgur.com/rZhwyAP.jpg)
 
 La nueva estructura implementa mejoras significativas:
 
