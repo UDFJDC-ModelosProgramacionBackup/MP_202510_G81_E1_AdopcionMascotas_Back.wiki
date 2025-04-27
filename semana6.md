@@ -31,8 +31,12 @@
 | Multimedia | Create | Debe tener un nombre, tipo y descripción asociados |
 | Multimedia | Delete | Cualquiera puede eliminar un multimedia |
 | Multimedia | Update | Cualquiera puede actualizar un multimedia |
+| AdoptionAplication | Create | Debe tener asociado una mascota,una fecha de inicio, una fecha de finalazacion y un estado |
 | AdoptionAplication | Update | No se pueden actualizar los siguientes atributos (excepto el administrador): _date_, _pet_, _owner_ |
-| AdoptionAplication | Dalete | Solo el usuario administrador puede eliminar la aplication a una adoption|
+| AdoptionAplication | Delete | Solo el usuario administrador puede eliminar la aplication a una adoption|
 | AdoptionFollowUp | Create | - Debe tener un veterinario asociado <br> - Debe registrarse una descripción del seguimiento <br> - Debe indicarse la condición de la mascota |
 | AdoptionFollowUp | Update | - Solo puede ser actualizado si el estado de seguimiento es 'OPEN' <br> - Solo el veterinario asignado puede actualizar la información |
 | AdoptionFollowUp | Delete | - Solo el usuario con rol administrador puede eliminar un seguimiento de adopción |
+| AdoptionTest | Create | - Debe tener un veterinario asociado <br> - Debe tener un adoptante asociado |
+| AdoptionTest | Update | - Solo el veterinario asignado puede actualizar la información |
+| AdoptionTest | Delete | - Solo el usuario con rol administrador puede eliminar un el test de adopción |
